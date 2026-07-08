@@ -104,16 +104,15 @@ Statistical Tests:
 factor-investing/
 │
 ├── notebooks/
-│ └── factor_investing_backtester.ipynb
+│   └── factor_investing_backtester.ipynb
 │
 ├── src/
-│ ├── signals.py
-│ ├── portfolio.py
-│ ├── metrics.py
-│
+│   ├── signals.py
+│   ├── portfolio.py
+│   └── metrics.py
 │
 ├── report/
-│ └── factor_investing_report.pdf + project summary.pdf
+│   └── factor_investing_report.pdf + project summary.pdf
 │
 └── README.md
 
